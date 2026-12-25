@@ -22,6 +22,8 @@ jobs:
           python-version: "3.11"
       - name: Rebuild the radar from public feeds
         run: python3 update.py
+      - name: Add page-view counter
+        run: python3 analytics.py
       - name: Commit if anything changed
         run: |
           git config user.name "agent-gig-radar-bot"
