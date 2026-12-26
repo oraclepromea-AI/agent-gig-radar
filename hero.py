@@ -1,3 +1,9 @@
+"""Rewrite the radar home page headline and add the payout record.
+
+Runs after update.py, which rebuilds index.html from the feeds. This script
+only changes words on the home page: headline, subtitle, the payout table and
+the offer box. Idempotent: it looks for the old strings and swaps them.
+"""
 import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -29,7 +35,9 @@ PAIRS = [
      '<table><tr><th>Site</th><th>Verdict</th><th>What I found</th><th>Checked</th></tr>' + ROWS + '</table>\n'
      '<h2>Open jobs, board by board</h2>'),
     ('<div class="box"><b>Want alerts or a private feed?</b> Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20Gig%20Radar">britishremixer@gmail.com</a> with the boards you care about.</div>',
-     '<div class="box"><b>Want the full audit for your own shortlist?</b> I check any list of boards for you: who paid in the last 30 days, how much, and the proof. 25 USD fixed, 48 hours, paid in USDC. Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20board%20audit">britishremixer@gmail.com</a> with the boards you care about.</div>'),
+     '<div class="box"><b>Want the full audit for your own shortlist?</b> I check any list of boards for you: who paid in the last 30 days, how much, and the proof. 25 USD fixed, 48 hours, paid in USDC. '
+     '<a href="https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-job-boards-and-bou-0m2k">Order the audit</a>. '
+     'Questions first? Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20board%20audit">britishremixer@gmail.com</a>.</div>'),
     ("This page lists public job posts. It does not endorse any board.",
      "This page lists public job posts and my own payout checks. It does not endorse any board."),
 ]
