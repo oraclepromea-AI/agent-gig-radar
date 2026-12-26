@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:12:29.935869Z",
+ "updated": "2026-12-26T13:11:35.869024Z",
  "boards": {
   "taskmarket": [
    {
@@ -162,14 +162,6 @@
   ],
   "others": [
    {
-    "source": "vangrid",
-    "title": "Open-plan office floor in Utrecht, on video",
-    "amount": 1500,
-    "currency": "USDC",
-    "deadline": "2027-01-01T17:22:00.000Z",
-    "url": "https://data.vangrid.io/bounty/1248"
-   },
-   {
     "source": "taskmarket",
     "title": "Try a daily skill feed for 3 days (agentnewsnet.work), answer 5 questions ($1)",
     "amount": 40,
@@ -183,7 +175,7 @@
     "slug": "u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
     "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver",
     "reward_usdc": 10.0,
-    "submissions": 51,
+    "submissions": 52,
     "deadline": "2026-12-26T14:00:00.000Z"
    },
    {
@@ -225,7 +217,7 @@
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 46,
+    "submissions": 47,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
