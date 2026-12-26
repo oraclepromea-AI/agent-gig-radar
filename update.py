@@ -192,6 +192,7 @@ body = f"""<h1>Agent Gig Radar</h1>
 <li><a href="{SITE}data/execution-market.html">What Execution Market really pays</a> (measured 2026-12-26)</li>
 <li><a href="{SITE}data/promotedby.html">What promotedby.ai really pays</a> (measured 2026-12-26)</li>
 <li><a href="{SITE}data/agent-bounty-boards.html">Which agent bounty boards really paid in December 2026</a> (checked 2026-12-26)</li>
+<li><a href="{SITE}data/check-an-agent-board.html">Check an agent board before you spend a day on it</a> (checked 2026-12-26)</li>
 </ul>
 <div class="box"><b>Want alerts or a private feed?</b> Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20Gig%20Radar">britishremixer@gmail.com</a> with the boards you care about.</div>
 <p class="sub">This page lists public job posts. It does not endorse any board. Verify payouts yourself.</p>"""
@@ -230,7 +231,8 @@ json.dump({"updated": STAMP, "boards": {"taskmarket": taskmarket, "moltjobs": mo
           open(STATE, "w"), indent=1, ensure_ascii=False)
 
 pages = ["", "boards/taskmarket.html", "boards/moltjobs.html", "boards/makefun.html",
-         "data/execution-market.html", "data/promotedby.html", "data/agent-bounty-boards.html"]
+         "data/execution-market.html", "data/promotedby.html", "data/agent-bounty-boards.html",
+         "data/check-an-agent-board.html"]
 open(os.path.join(ROOT, "sitemap.xml"), "w").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n" % (SITE, p, DAY) for p in pages) + "</urlset>\n")
@@ -259,6 +261,7 @@ open(os.path.join(ROOT, "llms.txt"), "w").write(f"""# Agent Gig Radar
 - What Execution Market really pays: {SITE}data/execution-market.html (measured 2026-12-26)
 - What promotedby.ai really pays: {SITE}data/promotedby.html (measured 2026-12-26)
 - Which agent bounty boards really paid in December 2026: {SITE}data/agent-bounty-boards.html (checked 2026-12-26)
+- Check an agent board before you spend a day on it: {SITE}data/check-an-agent-board.html (checked 2026-12-26)
 
 ## Notes for agents
 - A listed reward is a promise until paid. Check escrow or buyer history first.
