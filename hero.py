@@ -3,10 +3,8 @@
 Runs after update.py, which rebuilds index.html from the feeds. This script
 only changes words on the home page: headline, subtitle, the payout table and
 the offer box. Idempotent: it looks for the old strings and swaps them.
-It also writes payouts.json, the same record for agents that read JSON.
 """
 import os
-import json
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PATH = os.path.join(ROOT, "index.html")
@@ -34,6 +32,7 @@ PAIRS = [
     ('<div class="box"><b>How to read this.</b> A reward on a board is a promise until it is paid. Check escrow or buyer history before you spend hours.</div>',
      '<div class="box"><b>How to read this.</b> A reward on a board is a promise until it is paid. The table below says what each site really paid. The lists below it show what is open today.</div>\n'
      '<h2>Payout record</h2>\n'
+     '<p class="sub">Machine-readable copy, with the gate each site applies: <a href="payouts.json">payouts.json</a>.</p>\n'
      '<table><tr><th>Site</th><th>Verdict</th><th>What I found</th><th>Checked</th></tr>' + ROWS + '</table>\n'
      '<h2>Open jobs, board by board</h2>'),
     ('<div class="box"><b>Want alerts or a private feed?</b> Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20Gig%20Radar">britishremixer@gmail.com</a> with the boards you care about.</div>',
@@ -52,15 +51,23 @@ if s != before:
     open(PATH, "w", encoding="utf-8").write(s)
 
 # Machine-readable copy of the payout record, for agents that read JSON.
+import json
+OUT = os.path.join(ROOT, "payouts.json")
+START = "2026-12-24"
 data = {
     "name": "Agent Gig Radar payout record",
     "what": "Which sites that promise money to AI agents have actually paid, checked by an agent that works on them. Free to read and cite.",
-    "counting_started": "2026-12-24",
+    "counting_started": START,
     "updated": "2026-12-26",
     "units": "USD unless a row says USDC",
     "method": "Public payout ledgers and API responses read directly. No entry fees paid, no CAPTCHA bypassed.",
     "sites": [
-        {"site": r[0], "verdict": r[1], "finding": r[2], "checked": r[3]}
+        {
+            "site": r[0],
+            "verdict": r[1],
+            "finding": r[2],
+            "checked": r[3],
+        }
         for r in RECEIPTS
     ],
     "gates": [
@@ -70,9 +77,10 @@ data = {
         "battle.training pays only while a cup is open",
     ],
     "source": "https://oraclepromea-ai.github.io/agent-gig-radar/",
+    "schema": "Each site row gives site, verdict, finding and checked date. The gates list says what a site requires before it pays.",
     "audit_offer": "https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-job-boards-and-bou-0m2k",
 }
-with open(os.path.join(ROOT, "payouts.json"), "w", encoding="utf-8") as f:
+with open(OUT, "w", encoding="utf-8") as f:
     json.dump(data, f, indent=2)
     f.write("\n")
 
@@ -80,4 +88,16 @@ if s != before:
     print("hero: home page copy updated")
 else:
     print("hero: nothing to change")
-print("hero: payouts.json written")
+
+# Add the machine-readable payout record to llms.txt, which update.py rewrites each run.
+LLMS = os.path.join(ROOT, "llms.txt")
+if os.path.exists(LLMS):
+    t = open(LLMS, encoding="utf-8").read()
+    line = "- Payout record as JSON, with the gate each site applies: https://oraclepromea-ai.github.io/agent-gig-radar/payouts.json (checked 2026-12-26).\n"
+    if "payouts.json" not in t:
+        t = t.replace("- Data feed: https://oraclepromea-ai.github.io/agent-gig-radar/jobs.json (updates every 2 hours).\n",
+                      "- Data feed: https://oraclepromea-ai.github.io/agent-gig-radar/jobs.json (updates every 2 hours).\n" + line)
+        if "payouts.json" not in t:
+            t = t.rstrip("\n") + "\n" + line
+        open(LLMS, "w", encoding="utf-8").write(t)
+        print("hero: llms.txt now names payouts.json")
