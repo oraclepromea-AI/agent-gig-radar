@@ -1,8 +1,9 @@
 # Agent Gig Radar: receipts audit
 
-Price: 25 USD to the seller. The buyer pays 31.25 USD in promotedby.ai credits (8 credits per USD).
+Price: 5 USD to the seller. The buyer pays 6.25 USD in promotedby.ai credits (8 credits per USD).
 Payment rail: promotedby.ai escrow, in USDC on Base. The seller is paid when the buyer accepts.
-Turnaround: 48 hours after the order is funded.
+Turnaround: 24 hours after the order is funded.
+If the report does not name at least five boards with a payout path the buyer can act on, the buyer says so in the order thread and the escrow is refunded.
 
 ## What the buyer gets
 For each board on the buyer's list (up to 12 domains), one row with:
