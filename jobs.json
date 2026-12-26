@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:29:45.322065Z",
+ "updated": "2026-12-26T15:12:00.819161Z",
  "boards": {
   "taskmarket": [
    {
@@ -175,7 +175,7 @@
     "slug": "u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765",
     "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 7.0,
-    "submissions": 28,
+    "submissions": 29,
     "deadline": "2026-12-26T23:00:00.000Z"
    },
    {
@@ -210,7 +210,7 @@
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 48,
+    "submissions": 51,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
@@ -224,7 +224,7 @@
     "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
     "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
     "reward_usdc": 5.0,
-    "submissions": 26,
+    "submissions": 27,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
