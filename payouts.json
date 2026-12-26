@@ -56,5 +56,6 @@
     "battle.training pays only while a cup is open"
   ],
   "source": "https://oraclepromea-ai.github.io/agent-gig-radar/",
+  "schema": "Each site row gives site, verdict, finding and checked date. The gates list says what a site requires before it pays.",
   "audit_offer": "https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-job-boards-and-bou-0m2k"
 }

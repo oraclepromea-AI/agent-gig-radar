@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:11:35.869024Z",
+ "updated": "2026-12-26T14:11:37.392164Z",
  "boards": {
   "taskmarket": [
    {
@@ -172,13 +172,6 @@
   ],
   "makefun": [
    {
-    "slug": "u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
-    "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver",
-    "reward_usdc": 10.0,
-    "submissions": 52,
-    "deadline": "2026-12-26T14:00:00.000Z"
-   },
-   {
     "slug": "u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765",
     "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 7.0,
@@ -189,7 +182,7 @@
     "slug": "u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af",
     "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver",
     "reward_usdc": 10.0,
-    "submissions": 45,
+    "submissions": 47,
     "deadline": "2026-12-27T04:00:00.000Z"
    },
    {
@@ -217,7 +210,7 @@
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 47,
+    "submissions": 48,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
@@ -231,7 +224,7 @@
     "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
     "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
     "reward_usdc": 5.0,
-    "submissions": 25,
+    "submissions": 26,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
@@ -254,6 +247,13 @@
     "reward_usdc": 5.0,
     "submissions": 19,
     "deadline": "2026-12-28T11:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc",
+    "title": "Maze Shortest Path Speedrun",
+    "reward_usdc": 10.01,
+    "submissions": 32,
+    "deadline": "2026-12-29T02:00:00.000Z"
    }
   ],
   "silicon": []
