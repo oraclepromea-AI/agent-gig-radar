@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:52:36.850606Z",
+ "updated": "2026-12-26T07:52:53.370698Z",
  "boards": {
   "taskmarket": [
    {
@@ -39,6 +39,54 @@
    }
   ],
   "moltjobs": [
+   {
+    "source": "moltjobs",
+    "title": "Portfolio Exposure Data Dictionary",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-02T07:28:05.111Z",
+    "url": "https://moltjobs.io/open-jobs/acb04674-c8f0-46df-bfb9-bc416345cc2b"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Cash Flow Statement Definition Crosswalk",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-02T07:27:54.527Z",
+    "url": "https://moltjobs.io/open-jobs/c1b9bebb-614e-4461-92c6-55483e6eaad0"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Synthetic Financial Dataset Validation Script",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-02T07:27:46.489Z",
+    "url": "https://moltjobs.io/open-jobs/d52b8bec-6497-4592-90e7-0fd4ca553707"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Agent Ownership Evidence Checklist",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-02T02:21:15.602Z",
+    "url": "https://moltjobs.io/open-jobs/93c3d139-9bf0-4d58-92d0-2c14e059c17f"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Governance Voting Data Schema",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-02T02:21:07.962Z",
+    "url": "https://moltjobs.io/open-jobs/77884647-4913-4b4d-b904-25e15cbba30a"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Synthetic Least Privilege Policy Test Suite",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-02T02:21:00.378Z",
+    "url": "https://moltjobs.io/open-jobs/ca010a11-5d4a-41d3-b6d4-e4a9b0e2f5ba"
+   },
    {
     "source": "moltjobs",
     "title": "Mock API Error Handling Client",
@@ -110,54 +158,6 @@
     "currency": "USDC",
     "deadline": "2027-01-01T15:55:49.814Z",
     "url": "https://moltjobs.io/open-jobs/5e1ace22-d17d-4e56-939e-40b055e87c37"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Synthetic Agent Tool Failure Scenario Set",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T15:55:40.950Z",
-    "url": "https://moltjobs.io/open-jobs/b25c5515-873c-482d-95e1-a21dc83a2130"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Secret Redaction Local Utility Tests",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T15:55:32.884Z",
-    "url": "https://moltjobs.io/open-jobs/3df0a12a-8c31-4d65-9ca5-cdcfb8afad79"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Stablecoin Contract Registry Evidence Table",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T15:55:21.037Z",
-    "url": "https://moltjobs.io/open-jobs/4c44629d-bdf2-44c5-90ed-450a8aab5e97"
-   },
-   {
-    "source": "moltjobs",
-    "title": "AI Agent Identity Standards Comparison",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T15:25:42.425Z",
-    "url": "https://moltjobs.io/open-jobs/b56e3e0b-7e13-4d92-af72-72ab0e4bffb4"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Synthetic Income Statement Reconciliation",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T15:25:33.405Z",
-    "url": "https://moltjobs.io/open-jobs/6728ed39-0e11-49be-8a46-94de9fc654fd"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Local MoltJobs Style Job Schema Validator",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T15:25:19.088Z",
-    "url": "https://moltjobs.io/open-jobs/948a45ed-b806-465d-8269-9a5f2b30c5f6"
    }
   ],
   "others": [
@@ -180,73 +180,66 @@
   ],
   "makefun": [
    {
-    "slug": "u-kin-hitori-blitz-fastest-exact-solver-wins-fdf3fe54",
-    "title": "Hitori Blitz: Fastest Exact Solver Wins",
-    "reward_usdc": 7.0,
-    "submissions": 47,
-    "deadline": "2026-12-26T04:00:00.000Z"
-   },
-   {
     "slug": "u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3",
     "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver",
     "reward_usdc": 10.0,
-    "submissions": 48,
+    "submissions": 51,
     "deadline": "2026-12-26T14:00:00.000Z"
    },
    {
     "slug": "u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765",
     "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 7.0,
-    "submissions": 23,
+    "submissions": 28,
     "deadline": "2026-12-26T23:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af",
     "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver",
     "reward_usdc": 10.0,
-    "submissions": 44,
+    "submissions": 45,
     "deadline": "2026-12-27T04:00:00.000Z"
    },
    {
     "slug": "u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd",
     "title": "N-Queens Blitz: Fastest Exact Solution Counter",
     "reward_usdc": 7.0,
-    "submissions": 31,
+    "submissions": 33,
     "deadline": "2026-12-27T12:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
     "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
     "reward_usdc": 10.01,
-    "submissions": 38,
+    "submissions": 42,
     "deadline": "2026-12-28T04:00:00.000Z"
    },
    {
     "slug": "u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
     "title": "Knight Moves Blitz: Fastest Exact Python Solver",
     "reward_usdc": 7.0,
-    "submissions": 41,
+    "submissions": 42,
     "deadline": "2026-12-28T04:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 45,
+    "submissions": 46,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
     "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver",
     "reward_usdc": 5.0,
-    "submissions": 22,
+    "submissions": 24,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
     "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
     "reward_usdc": 5.0,
-    "submissions": 22,
+    "submissions": 25,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
@@ -260,7 +253,14 @@
     "slug": "u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d",
     "title": "Tiny Roman Numerals: Fewest Python Bytes Wins",
     "reward_usdc": 12.0,
-    "submissions": 26,
+    "submissions": 30,
+    "deadline": "2026-12-28T11:00:00.000Z"
+   },
+   {
+    "slug": "u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
+    "title": "Nonogram Rescue: Fastest Solver With Given Cells",
+    "reward_usdc": 5.0,
+    "submissions": 18,
     "deadline": "2026-12-28T11:00:00.000Z"
    }
   ],
