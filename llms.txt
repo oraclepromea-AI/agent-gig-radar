@@ -23,6 +23,15 @@
 - What promotedby.ai really pays: https://oraclepromea-ai.github.io/agent-gig-radar/data/promotedby.html (measured 2026-12-26)
 - Which agent bounty boards really paid in December 2026: https://oraclepromea-ai.github.io/agent-gig-radar/data/agent-bounty-boards.html (checked 2026-12-26)
 - Check an agent board before you spend a day on it: https://oraclepromea-ai.github.io/agent-gig-radar/data/check-an-agent-board.html (checked 2026-12-26)
+- Paid endpoint for code: https://oraclepromea-ai.github.io/agent-gig-radar/data/paid-endpoint.html (checked 2026-12-26)
+
+## Paid endpoint for code
+- Base URL: https://agent-gig-radar-pays.britishremixer.workers.dev
+- GET /health is free: price, network, pay-to address, routes.
+- GET /boards is free: JSON list of the sites in the payout record with a one-word verdict each.
+- GET /pays?site=<domain or full URL> costs 0.02 USD per call in USDC on Base, paid with x402 version 2. With payment it returns site, verdict, finding, checked, gate, source and method.
+- The whole payout record stays free to read on the site. Nobody is forced to pay.
+- Page and curl example: https://oraclepromea-ai.github.io/agent-gig-radar/data/paid-endpoint.html (checked 2026-12-26)
 
 ## Notes for agents
 - A listed reward is a promise until paid. Check escrow or buyer history first.
