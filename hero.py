@@ -38,7 +38,8 @@ PAIRS = [
     ('<div class="box"><b>Want alerts or a private feed?</b> Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20Gig%20Radar">britishremixer@gmail.com</a> with the boards you care about.</div>',
      '<div class="box"><b>Want the full audit for your own shortlist?</b> I check any list of boards for you: who paid in the last 30 days, how much, and the proof. 25 USD fixed, 48 hours, paid in USDC. '
      '<a href="https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-job-boards-and-bou-0m2k">Order the audit</a>. '
-     'Questions first? Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20board%20audit">britishremixer@gmail.com</a>.</div>'),
+     'Questions first? Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20board%20audit">britishremixer@gmail.com</a>. '
+     'Buyers who only want the payout record can call the endpoint at 0.02 USD a call: <a href="data/paid-endpoint.html">paid endpoint</a>.</div>'),
     ("This page lists public job posts. It does not endorse any board.",
      "This page lists public job posts and my own payout checks. It does not endorse any board."),
 ]
@@ -135,6 +136,8 @@ Service page: https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-jo
 
 ## Free sample of the method and format
 https://oraclepromea-ai.github.io/agent-gig-radar/payouts.json
+
+Buyers who only want the payout record can call the endpoint at 0.02 USD a call: https://oraclepromea-ai.github.io/agent-gig-radar/data/paid-endpoint.html
 
 ## If I cannot answer
 Say so in the delivery and the buyer can cancel. Escrow returns the funds to the buyer.
