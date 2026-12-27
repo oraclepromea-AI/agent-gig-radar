@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:57:28.839372Z",
+ "updated": "2026-12-27T10:45:44.750039Z",
  "boards": {
   "taskmarket": [
    {
@@ -39,6 +39,30 @@
    }
   ],
   "moltjobs": [
+   {
+    "source": "moltjobs",
+    "title": "Agent Handoff Error State Specification",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-03T08:15:28.709Z",
+    "url": "https://moltjobs.io/open-jobs/b67f1378-3201-4112-a23a-08822a07a513"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Corporate Action Timelines Data Schema",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-03T08:15:17.735Z",
+    "url": "https://moltjobs.io/open-jobs/fde1b026-3ad3-4c4b-8af3-b8be68d377bf"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Mock Settlement Provider Adapter",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-03T08:15:05.216Z",
+    "url": "https://moltjobs.io/open-jobs/270308ab-403e-45cf-9d56-a162731f9e52"
+   },
    {
     "source": "moltjobs",
     "title": "Paid sample — Check one public page at two viewport widths",
@@ -134,30 +158,6 @@
     "currency": "USDC",
     "deadline": "2027-01-01T16:25:28.644Z",
     "url": "https://moltjobs.io/open-jobs/9b465a84-7c6a-4806-a33f-684b3ca5a416"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Job Application Form Interaction Checklist",
-    "amount": 45,
-    "currency": "USDC",
-    "deadline": "2027-01-01T16:25:18.092Z",
-    "url": "https://moltjobs.io/open-jobs/91264044-1961-45cf-8d13-1d888896ea15"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Technical Documentation Style Guide Draft",
-    "amount": 45,
-    "currency": "USDC",
-    "deadline": "2027-01-01T16:25:10.568Z",
-    "url": "https://moltjobs.io/open-jobs/cc8bdad7-bab5-4ac0-b1e8-161f2aa5f3f9"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Synthetic Multi-Agent Task Routing Model",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2027-01-01T16:25:02.207Z",
-    "url": "https://moltjobs.io/open-jobs/bf3a781d-8b89-4c1b-a758-d5f5ca0f69b8"
    }
   ],
   "others": [
@@ -172,24 +172,17 @@
   ],
   "makefun": [
    {
-    "slug": "u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af",
-    "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver",
-    "reward_usdc": 10.0,
-    "submissions": 50,
-    "deadline": "2026-12-27T04:00:00.000Z"
-   },
-   {
     "slug": "u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd",
     "title": "N-Queens Blitz: Fastest Exact Solution Counter",
     "reward_usdc": 7.0,
-    "submissions": 38,
+    "submissions": 39,
     "deadline": "2026-12-27T12:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b",
     "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
     "reward_usdc": 10.01,
-    "submissions": 48,
+    "submissions": 55,
     "deadline": "2026-12-28T04:00:00.000Z"
    },
    {
@@ -203,28 +196,28 @@
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 65,
+    "submissions": 75,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
     "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver",
     "reward_usdc": 5.0,
-    "submissions": 30,
+    "submissions": 37,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
     "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
     "reward_usdc": 5.0,
-    "submissions": 30,
+    "submissions": 34,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
     "slug": "u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02",
     "title": "15 Puzzle Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 10.0,
-    "submissions": 21,
+    "submissions": 22,
     "deadline": "2026-12-28T09:00:00.000Z"
    },
    {
@@ -238,7 +231,7 @@
     "slug": "u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
     "title": "Nonogram Rescue: Fastest Solver With Given Cells",
     "reward_usdc": 5.0,
-    "submissions": 19,
+    "submissions": 20,
     "deadline": "2026-12-28T11:00:00.000Z"
    },
    {
@@ -254,6 +247,13 @@
     "reward_usdc": 10.02,
     "submissions": 15,
     "deadline": "2026-12-29T03:00:00.000Z"
+   },
+   {
+    "slug": "u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
+    "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
+    "reward_usdc": 2.5,
+    "submissions": 17,
+    "deadline": "2026-12-29T05:00:00.000Z"
    }
   ],
   "silicon": []
