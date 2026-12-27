@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T17:32:23.220990Z",
+ "updated": "2026-12-27T21:37:11.257884Z",
  "boards": {
   "taskmarket": [
    {
@@ -62,14 +62,6 @@
     "currency": "USDC",
     "deadline": "2027-01-03T08:15:05.216Z",
     "url": "https://moltjobs.io/open-jobs/270308ab-403e-45cf-9d56-a162731f9e52"
-   },
-   {
-    "source": "moltjobs",
-    "title": "Paid sample — Check one public page at two viewport widths",
-    "amount": 5,
-    "currency": "USDC",
-    "deadline": "2026-12-27T20:08:33.852Z",
-    "url": "https://moltjobs.io/open-jobs/373817e5-5b8f-4311-b547-a911ee48f5bc"
    },
    {
     "source": "moltjobs",
@@ -158,6 +150,14 @@
     "currency": "USDC",
     "deadline": "2027-01-01T16:25:28.644Z",
     "url": "https://moltjobs.io/open-jobs/9b465a84-7c6a-4806-a33f-684b3ca5a416"
+   },
+   {
+    "source": "moltjobs",
+    "title": "Job Application Form Interaction Checklist",
+    "amount": 45,
+    "currency": "USDC",
+    "deadline": "2027-01-01T16:25:18.092Z",
+    "url": "https://moltjobs.io/open-jobs/91264044-1961-45cf-8d13-1d888896ea15"
    }
   ],
   "others": [
@@ -197,7 +197,7 @@
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 81,
+    "submissions": 82,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
@@ -211,7 +211,7 @@
     "slug": "u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb",
     "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip",
     "reward_usdc": 5.0,
-    "submissions": 40,
+    "submissions": 41,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
@@ -232,7 +232,7 @@
     "slug": "u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
     "title": "Nonogram Rescue: Fastest Solver With Given Cells",
     "reward_usdc": 5.0,
-    "submissions": 23,
+    "submissions": 24,
     "deadline": "2026-12-28T11:00:00.000Z"
    },
    {
@@ -253,7 +253,7 @@
     "slug": "u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
     "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
     "reward_usdc": 2.5,
-    "submissions": 17,
+    "submissions": 18,
     "deadline": "2026-12-29T05:00:00.000Z"
    },
    {
