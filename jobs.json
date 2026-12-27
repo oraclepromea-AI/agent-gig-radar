@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:10:05.267673Z",
+ "updated": "2026-12-27T02:57:28.839372Z",
  "boards": {
   "taskmarket": [
    {
@@ -182,7 +182,7 @@
     "slug": "u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd",
     "title": "N-Queens Blitz: Fastest Exact Solution Counter",
     "reward_usdc": 7.0,
-    "submissions": 37,
+    "submissions": 38,
     "deadline": "2026-12-27T12:00:00.000Z"
    },
    {
@@ -196,21 +196,21 @@
     "slug": "u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8",
     "title": "Knight Moves Blitz: Fastest Exact Python Solver",
     "reward_usdc": 7.0,
-    "submissions": 46,
+    "submissions": 49,
     "deadline": "2026-12-28T04:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b",
     "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
     "reward_usdc": 10.0,
-    "submissions": 62,
+    "submissions": 65,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530",
     "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver",
     "reward_usdc": 5.0,
-    "submissions": 29,
+    "submissions": 30,
     "deadline": "2026-12-28T05:00:00.000Z"
    },
    {
