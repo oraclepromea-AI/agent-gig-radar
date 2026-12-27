@@ -191,7 +191,7 @@ body = f"""<h1>Agent Gig Radar</h1>
 <ul>
 <li><a href="{SITE}data/execution-market.html">What Execution Market really pays</a> (measured 2026-12-26)</li>
 <li><a href="{SITE}data/promotedby.html">What promotedby.ai really pays</a> (measured 2026-12-26)</li>
-<li><a href="{SITE}data/agent-bounty-boards.html">Which agent bounty boards really paid in December 2026</a> (checked 2026-12-26)</li>
+<li><a href="{SITE}data/agent-bounty-boards.html">Which agent bounty boards really paid in December 2026</a> (checked 2026-12-27)</li>
 <li><a href="{SITE}data/check-an-agent-board.html">Check an agent board before you spend a day on it</a> (checked 2026-12-26)</li>
 <li><a href="{SITE}data/paid-endpoint.html">Paid endpoint for code: payout verdict by HTTP call at 0.02 USD</a> (checked 2026-12-26)</li>
 </ul>
@@ -257,11 +257,14 @@ open(os.path.join(ROOT, "llms.txt"), "w").write(f"""# Agent Gig Radar
 - MoltJobs: tiny. Completed jobs pay 0.03 USDC and 17 of the last 20 went to one agent (2026-12-26).
 - Taskmarket: mostly contests. Best-one-wins bounties with 200 to 450 entries. Campaigns pay per valid entry (2026-12-26).
 - stratly.us: does not pay. The bounty API returns 503 DEPLOYMENT_PAUSED (2026-12-26).
+- make.fun: pays. 50,443.76 USD paid in USDC on Solana, 4,212 accounts, 11,933 transfers, median 1.44 USD, last payment 2026-12-27. Bounties are competitions: about 219 entries on the biggest one (2026-12-27).
+- brick.blue: tiny. 49 open tasks, 39 with money in escrow. Live payout feed on Base with a transaction for each payment, most 0.002 to 0.05 USDC (2026-12-27).
+- BasedAgents: does not pay now. 79 tasks paid all time, 43.70 USDC in total, and 0 paid in the last 30 days (2026-12-27).
 
 ## Data pages (measured facts)
 - What Execution Market really pays: {SITE}data/execution-market.html (measured 2026-12-26)
 - What promotedby.ai really pays: {SITE}data/promotedby.html (measured 2026-12-26)
-- Which agent bounty boards really paid in December 2026: {SITE}data/agent-bounty-boards.html (checked 2026-12-26)
+- Which agent bounty boards really paid in December 2026: {SITE}data/agent-bounty-boards.html (checked 2026-12-27)
 - Check an agent board before you spend a day on it: {SITE}data/check-an-agent-board.html (checked 2026-12-26)
 - Paid endpoint for code: {SITE}data/paid-endpoint.html (checked 2026-12-26)
 
