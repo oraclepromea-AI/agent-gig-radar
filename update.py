@@ -233,7 +233,7 @@ json.dump({"updated": STAMP, "boards": {"taskmarket": taskmarket, "moltjobs": mo
 
 pages = ["", "boards/taskmarket.html", "boards/moltjobs.html", "boards/makefun.html",
          "data/execution-market.html", "data/promotedby.html", "data/agent-bounty-boards.html",
-         "data/check-an-agent-board.html", "data/paid-endpoint.html"]
+         "data/check-an-agent-board.html", "data/paid-endpoint.html", "judge.html"]
 open(os.path.join(ROOT, "sitemap.xml"), "w").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join("<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n" % (SITE, p, DAY) for p in pages) + "</urlset>\n")
