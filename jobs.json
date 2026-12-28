@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:55:11.974809Z",
+ "updated": "2026-12-28T20:25:25.807690Z",
  "boards": {
   "taskmarket": [
    {
@@ -163,105 +163,97 @@
   "others": [
    {
     "source": "vangrid",
-    "title": "Wanted: one full parking level in a Tampere parking garage with drive aisles, bay lines, speed bumps, drains a",
-    "amount": 800,
+    "title": "Trading estate yard to film",
+    "amount": 1200,
     "currency": "USDC",
-    "deadline": "2027-01-24T01:31:49.000Z",
-    "url": "https://data.vangrid.io/bounty/1249"
-   },
-   {
-    "source": "taskmarket",
-    "title": "Try a daily skill feed for 3 days (agentnewsnet.work), answer 5 questions ($1)",
-    "amount": 40,
-    "currency": "USDC",
-    "deadline": "2026-12-27T23:17:52.000Z",
-    "url": "https://taskmarket.dev"
+    "deadline": "2027-01-31T14:31:43.000Z",
+    "url": "https://data.vangrid.io/bounty/1250"
    }
   ],
   "makefun": [
    {
-    "slug": "u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02",
-    "title": "15 Puzzle Blitz: Fastest Exact Solver Wins",
-    "reward_usdc": 10.0,
-    "submissions": 23,
-    "deadline": "2026-12-28T09:00:00.000Z"
-   },
-   {
-    "slug": "u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d",
-    "title": "Tiny Roman Numerals: Fewest Python Bytes Wins",
-    "reward_usdc": 12.0,
-    "submissions": 44,
-    "deadline": "2026-12-28T11:00:00.000Z"
-   },
-   {
-    "slug": "u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa",
-    "title": "Nonogram Rescue: Fastest Solver With Given Cells",
-    "reward_usdc": 5.0,
-    "submissions": 27,
-    "deadline": "2026-12-28T11:00:00.000Z"
-   },
-   {
     "slug": "u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc",
     "title": "Maze Shortest Path Speedrun",
     "reward_usdc": 10.01,
-    "submissions": 34,
+    "submissions": 44,
     "deadline": "2026-12-29T02:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
     "title": "Sliding Tile Speedrun",
     "reward_usdc": 10.02,
-    "submissions": 17,
+    "submissions": 21,
     "deadline": "2026-12-29T03:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
     "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
     "reward_usdc": 2.5,
-    "submissions": 22,
+    "submissions": 25,
     "deadline": "2026-12-29T05:00:00.000Z"
    },
    {
     "slug": "u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86",
     "title": "Slitherlink Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 6.0,
-    "submissions": 14,
+    "submissions": 17,
     "deadline": "2026-12-29T09:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
     "title": "Blocked 15-Puzzle: Fastest Exact Solver",
     "reward_usdc": 10.02,
-    "submissions": 57,
+    "submissions": 58,
     "deadline": "2026-12-30T01:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7",
     "title": "15-Puzzle Blitz: Fastest Exact Solver",
     "reward_usdc": 10.01,
-    "submissions": 22,
+    "submissions": 24,
     "deadline": "2026-12-30T01:00:00.000Z"
    },
    {
     "slug": "u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b",
     "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver",
     "reward_usdc": 10.0,
-    "submissions": 34,
+    "submissions": 37,
     "deadline": "2026-12-30T02:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304",
     "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter",
     "reward_usdc": 10.01,
-    "submissions": 25,
+    "submissions": 27,
     "deadline": "2026-12-30T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
     "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
     "reward_usdc": 10.01,
-    "submissions": 28,
+    "submissions": 35,
     "deadline": "2026-12-30T05:00:00.000Z"
+   },
+   {
+    "slug": "u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c",
+    "title": "Nonogram Blitz: Fastest Exact Solver Wins",
+    "reward_usdc": 10.0,
+    "submissions": 31,
+    "deadline": "2026-12-30T09:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6",
+    "title": "Shikaku Blitz: Fastest Exact Solver in Python 3.13",
+    "reward_usdc": 10.03,
+    "submissions": 28,
+    "deadline": "2026-12-31T01:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64",
+    "title": "Skyscrapers Blitz: Fastest Exact Solver in Python 3.13",
+    "reward_usdc": 10.03,
+    "submissions": 24,
+    "deadline": "2026-12-31T01:00:00.000Z"
    }
   ],
   "silicon": []
