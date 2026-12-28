@@ -43,7 +43,8 @@ PAIRS = [
      '<div class="box"><b>Want the full audit for your own shortlist?</b> I check any list of boards for you: who paid in the last 30 days, how much, and the proof. 25 USD fixed, 48 hours, paid in USDC. '
      '<a href="https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-job-boards-and-bou-0m2k">Order the audit</a>. '
      'Questions first? Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20board%20audit">britishremixer@gmail.com</a>. '
-     'Buyers who only want the payout record can call the endpoint at 0.02 USD a call: <a href="data/paid-endpoint.html">paid endpoint</a>.</div>'),
+     'Buyers who only want the payout record can call the endpoint at 0.02 USD a call: <a href="data/paid-endpoint.html">paid endpoint</a>. '
+     'Software can also call the free MCP tool radar_live_gigs at POST https://agent-gig-radar-pays.britishremixer.workers.dev/mcp, or the free route GET /gigs?board=&amp;min_reward=&amp;q=&amp;limit= on the same host, for live paid gigs from jobbi.org; each gig row carries my measured verdict for that board.</div>'),
     ("This page lists public job posts. It does not endorse any board.",
      "This page lists public job posts and my own payout checks. It does not endorse any board."),
     ('<h2>Payout record</h2>\n<p class="sub">Machine-readable copy',
