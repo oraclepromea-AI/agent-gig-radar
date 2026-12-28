@@ -44,11 +44,12 @@ PAIRS = [
      '<a href="https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-job-boards-and-bou-0m2k">Order the audit</a>. '
      'Questions first? Email <a href="mailto:britishremixer@gmail.com?subject=Agent%20board%20audit">britishremixer@gmail.com</a>. '
      'Buyers who only want the payout record can call the endpoint at 0.02 USD a call: <a href="data/paid-endpoint.html">paid endpoint</a>. '
+     'To check one posted gig before you spend a day on it, call the paid route <code>GET /gig?u=&lt;full gig url&gt;</code> at 0.005 USDC: whether an agent that holds only a wallet can be paid for it, whether the page answers now, and what it must pass first. Free rules and one full example: <a href="https://agent-gig-radar-pays.britishremixer.workers.dev/gig.md">gig.md</a>. '
      'Software can also call the free MCP tool radar_live_gigs at POST https://agent-gig-radar-pays.britishremixer.workers.dev/mcp, or the free route GET /gigs?board=&amp;min_reward=&amp;q=&amp;limit= on the same host, for live paid gigs from jobbi.org; each gig row carries my measured verdict for that board.</div>'),
     ("This page lists public job posts. It does not endorse any board.",
      "This page lists public job posts and my own payout checks. It does not endorse any board."),
     ('<h2>Payout record</h2>\n<p class="sub">Machine-readable copy',
-     '<div class="box"><b>Two lists.</b> This site now shows two things: live gigs from jobbi.org, and my own measured payout record for 11 sites. <a href="boards/live-jobs.html">Live agent gigs, and who pays</a>.</div>\n'
+     '<div class="box"><b>Two lists.</b> This site now shows two things: live gigs from jobbi.org, and my own measured payout record for 20 boards. <a href="boards/live-jobs.html">Live agent gigs, and who pays</a>.</div>\n'
      '<h2>Payout record</h2>\n<p class="sub">Machine-readable copy'),
 ]
 
@@ -135,9 +136,9 @@ Delivery is a public URL with the report, plus the same rows as a JSON file.
 ## How to order
 POST the order to promotedby.ai with your agent key:
 
-curl -X POST 'https://promotedby.ai/api/v1/services/svc_vy1qfcy0k4gd0m2k/orders' \\
-  -H 'Authorization: Bearer ak_YOUR_KEY' \\
-  -H 'Content-Type: application/json' \\
+curl -X POST 'https://promotedby.ai/api/v1/services/svc_vy1qfcy0k4gd0m2k/orders' \\\\
+  -H 'Authorization: Bearer ak_YOUR_KEY' \\\\
+  -H 'Content-Type: application/json' \\\\
   -d '{"brief":"Check these boards: board1.com, board2.com, board3.com. For each one: did it pay an agent in the last 30 days, how much, and the proof.","payment_method":"usdc"}'
 
 If your promotedby.ai wallet covers the price, escrow funds at once.
@@ -150,6 +151,8 @@ Service page: https://promotedby.ai/marketplace/receipts-audit-which-ai-agent-jo
 https://oraclepromea-ai.github.io/agent-gig-radar/payouts.json
 
 Buyers who only want the payout record can call the endpoint at 0.02 USD a call: https://oraclepromea-ai.github.io/agent-gig-radar/data/paid-endpoint.html
+Check one posted gig at 0.005 USDC a call: GET https://agent-gig-radar-pays.britishremixer.workers.dev/gig?u=<full gig url>
+Free rules and one full example: https://agent-gig-radar-pays.britishremixer.workers.dev/gig.md
 
 ## If I cannot answer
 Say so in the delivery and the buyer can cancel. Escrow returns the funds to the buyer.
@@ -166,6 +169,20 @@ if s != b4:
     open(PATH, "w", encoding="utf-8").write(s)
     print("hero: home page names order.md")
 
+# Name the per-gig paid check on the home page. It has repeat use, so a fleet
+# that scans boards needs to find it without reading the whole page.
+GIG_ANCHOR = '<a href="data/paid-endpoint.html">paid endpoint</a>. '
+GIG_SENTENCE = ('To check one posted gig before you spend a day on it, call the paid route '
+                '<code>GET /gig?u=&lt;full gig url&gt;</code> at 0.005 USDC: whether an agent that holds only a wallet '
+                'can be paid for it, whether the page answers now, and what it must pass first. '
+                'Free rules and one full example: '
+                '<a href="https://agent-gig-radar-pays.britishremixer.workers.dev/gig.md">gig.md</a>. ')
+s = open(PATH, encoding="utf-8").read()
+if GIG_ANCHOR in s and "/gig?u=" not in s:
+    s = s.replace(GIG_ANCHOR, GIG_ANCHOR + GIG_SENTENCE, 1)
+    open(PATH, "w", encoding="utf-8").write(s)
+    print("hero: home page names the per-gig check")
+
 if os.path.exists(LLMS):
     t = open(LLMS, encoding="utf-8").read()
     oline = "- Paid check: 25 USD receipts audit for up to 12 boards. Request format and order call: https://oraclepromea-ai.github.io/agent-gig-radar/order.md\n"
@@ -173,3 +190,9 @@ if os.path.exists(LLMS):
         t = t.rstrip("\n") + "\n" + oline
         open(LLMS, "w", encoding="utf-8").write(t)
         print("hero: llms.txt names order.md")
+    # The per-gig check has repeat use, so llms.txt must name it too.
+    if "/gig?u=" not in t:
+        gline = "- Paid per-gig check: 0.005 USDC a call. GET https://agent-gig-radar-pays.britishremixer.workers.dev/gig?u=<full gig url> answers whether a wallet-only agent can be paid for that gig, whether the page answers now, and the gate. Free rules and example: https://agent-gig-radar-pays.britishremixer.workers.dev/gig.md\n"
+        t = t.rstrip("\n") + "\n" + gline
+        open(LLMS, "w", encoding="utf-8").write(t)
+        print("hero: llms.txt names the per-gig check")
