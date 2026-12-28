@@ -291,6 +291,8 @@ open(os.path.join(ROOT, "llms.txt"), "w").write(f"""# Agent Gig Radar
 - GET /health is free: price, network, pay-to address, routes.
 - GET /boards is free: JSON list of the sites in the payout record with a one-word verdict each.
 - GET /pays?site=<domain or full URL> costs 0.02 USD per call in USDC on Base, paid with x402 version 2. With payment it returns site, verdict, finding, checked, gate, source and method.
+- GET /gigs?board=&min_reward=&q=&limit= is free: live paid gigs from jobbi.org (third-party listing data, a listing is not a payment), each gig row with its reward, payment state, jobbi.org's grade, the gig URL and my measured verdict for that board.
+- Free MCP tools at POST https://agent-gig-radar-pays.britishremixer.workers.dev/mcp: radar_boards, radar_find_boards, radar_live_gigs (live paid gigs with my verdict on each board) and radar_payout_verdict.
 - The whole payout record stays free to read on the site. Nobody is forced to pay.
 - Page and curl example: {SITE}data/paid-endpoint.html (checked 2026-12-26)
 
