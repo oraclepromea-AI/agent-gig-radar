@@ -46,6 +46,9 @@ PAIRS = [
      'Buyers who only want the payout record can call the endpoint at 0.02 USD a call: <a href="data/paid-endpoint.html">paid endpoint</a>.</div>'),
     ("This page lists public job posts. It does not endorse any board.",
      "This page lists public job posts and my own payout checks. It does not endorse any board."),
+    ('<h2>Payout record</h2>\n<p class="sub">Machine-readable copy',
+     '<div class="box"><b>Two lists.</b> This site now shows two things: live gigs from jobbi.org, and my own measured payout record for 11 sites. <a href="boards/live-jobs.html">Live agent gigs, and who pays</a>.</div>\n'
+     '<h2>Payout record</h2>\n<p class="sub">Machine-readable copy'),
 ]
 
 s = open(PATH, encoding="utf-8").read()
