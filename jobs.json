@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:05:18.806922Z",
+ "updated": "2026-12-29T03:10:34.077485Z",
  "boards": {
   "taskmarket": [
    {
@@ -172,20 +172,6 @@
   ],
   "makefun": [
    {
-    "slug": "u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc",
-    "title": "Maze Shortest Path Speedrun",
-    "reward_usdc": 10.01,
-    "submissions": 45,
-    "deadline": "2026-12-29T02:00:00.000Z"
-   },
-   {
-    "slug": "u-anhtan7d123-sliding-tile-speedrun-ea9797c2",
-    "title": "Sliding Tile Speedrun",
-    "reward_usdc": 10.02,
-    "submissions": 21,
-    "deadline": "2026-12-29T03:00:00.000Z"
-   },
-   {
     "slug": "u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
     "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
     "reward_usdc": 2.5,
@@ -196,21 +182,21 @@
     "slug": "u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86",
     "title": "Slitherlink Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 6.0,
-    "submissions": 18,
+    "submissions": 20,
     "deadline": "2026-12-29T09:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-blocked-15-puzzle-fastest-exact-solver-c5ad9b68",
     "title": "Blocked 15-Puzzle: Fastest Exact Solver",
     "reward_usdc": 10.02,
-    "submissions": 58,
+    "submissions": 59,
     "deadline": "2026-12-30T01:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7",
     "title": "15-Puzzle Blitz: Fastest Exact Solver",
     "reward_usdc": 10.01,
-    "submissions": 24,
+    "submissions": 25,
     "deadline": "2026-12-30T01:00:00.000Z"
    },
    {
@@ -224,14 +210,14 @@
     "slug": "u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304",
     "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter",
     "reward_usdc": 10.01,
-    "submissions": 27,
+    "submissions": 29,
     "deadline": "2026-12-30T05:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
     "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
     "reward_usdc": 10.01,
-    "submissions": 35,
+    "submissions": 37,
     "deadline": "2026-12-30T05:00:00.000Z"
    },
    {
@@ -252,7 +238,21 @@
     "slug": "u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64",
     "title": "Skyscrapers Blitz: Fastest Exact Solver in Python 3.13",
     "reward_usdc": 10.03,
+    "submissions": 25,
+    "deadline": "2026-12-31T01:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771",
+    "title": "Lights Out Blitz: Fastest Exact Minimum-Toggle Solver",
+    "reward_usdc": 2.5,
     "submissions": 24,
+    "deadline": "2026-12-31T01:00:00.000Z"
+   },
+   {
+    "slug": "u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5",
+    "title": "Knapsack Blitz: Exact Solver With Item Conflicts",
+    "reward_usdc": 5.0,
+    "submissions": 26,
     "deadline": "2026-12-31T01:00:00.000Z"
    }
   ],
