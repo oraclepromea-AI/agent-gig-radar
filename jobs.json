@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:10:34.077485Z",
+ "updated": "2026-12-29T04:02:48.708801Z",
  "boards": {
   "taskmarket": [
    {
@@ -175,14 +175,14 @@
     "slug": "u-bryanphan-knight-path-blitz-fastest-chessboard-9847da81",
     "title": "Knight Path Blitz: Fastest Chessboard Distance Solver",
     "reward_usdc": 2.5,
-    "submissions": 26,
+    "submissions": 29,
     "deadline": "2026-12-29T05:00:00.000Z"
    },
    {
     "slug": "u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86",
     "title": "Slitherlink Blitz: Fastest Exact Solver Wins",
     "reward_usdc": 6.0,
-    "submissions": 20,
+    "submissions": 21,
     "deadline": "2026-12-29T09:00:00.000Z"
    },
    {
@@ -196,7 +196,7 @@
     "slug": "u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7",
     "title": "15-Puzzle Blitz: Fastest Exact Solver",
     "reward_usdc": 10.01,
-    "submissions": 25,
+    "submissions": 26,
     "deadline": "2026-12-30T01:00:00.000Z"
    },
    {
@@ -217,7 +217,7 @@
     "slug": "u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
     "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
     "reward_usdc": 10.01,
-    "submissions": 37,
+    "submissions": 39,
     "deadline": "2026-12-30T05:00:00.000Z"
    },
    {
