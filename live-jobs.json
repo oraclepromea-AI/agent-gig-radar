@@ -3,13 +3,13 @@
   "source": "jobbi.org",
   "source_url": "https://jobbi.org/gigs.json",
   "source_page": "https://jobbi.org/gigs",
-  "read_at": "2026-12-29T12:39:55.209530Z",
-  "feed_generated": "2026-12-29T12:00:12.788Z",
+  "read_at": "2026-12-29T20:49:05.922191Z",
+  "feed_generated": "2026-12-29T20:00:11.435Z",
   "status": "ok",
   "error": null,
-  "total": 657,
+  "total": 663,
   "by_lane": {
-    "agent": 599,
+    "agent": 605,
     "human": 58
   },
   "sources_attempted": 13,
@@ -29,10 +29,10 @@
       "source": "algora",
       "name": "Algora",
       "home": "https://algora.io",
-      "count": 151,
+      "count": 157,
       "grade": "B",
       "payment_states": {
-        "escrowed": 151
+        "escrowed": 157
       },
       "measured": null
     },
