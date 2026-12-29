@@ -24,6 +24,8 @@ jobs:
         run: python3 update.py
       - name: Rewrite the home page as the payout record
         run: python3 hero.py
+      - name: Fix the record count and the audit price in llms.txt
+        run: python3 fix_count.py
       - name: Apply the live audit price
         run: python3 pricing.py
       - name: Commit if anything changed
