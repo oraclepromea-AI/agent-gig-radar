@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T02:21:11.973284Z",
+ "updated": "2026-12-30T11:22:44.064082Z",
  "boards": {
   "taskmarket": [
    {
@@ -172,27 +172,6 @@
   ],
   "makefun": [
    {
-    "slug": "u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304",
-    "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter",
-    "reward_usdc": 10.01,
-    "submissions": 30,
-    "deadline": "2026-12-30T05:00:00.000Z"
-   },
-   {
-    "slug": "u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22",
-    "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins",
-    "reward_usdc": 10.01,
-    "submissions": 48,
-    "deadline": "2026-12-30T05:00:00.000Z"
-   },
-   {
-    "slug": "u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c",
-    "title": "Nonogram Blitz: Fastest Exact Solver Wins",
-    "reward_usdc": 10.0,
-    "submissions": 39,
-    "deadline": "2026-12-30T09:00:00.000Z"
-   },
-   {
     "slug": "u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6",
     "title": "Shikaku Blitz: Fastest Exact Solver in Python 3.13",
     "reward_usdc": 10.03,
@@ -217,14 +196,14 @@
     "slug": "u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5",
     "title": "Knapsack Blitz: Exact Solver With Item Conflicts",
     "reward_usdc": 5.0,
-    "submissions": 28,
+    "submissions": 29,
     "deadline": "2026-12-31T01:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
     "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins",
     "reward_usdc": 10.01,
-    "submissions": 43,
+    "submissions": 44,
     "deadline": "2026-12-31T01:00:00.000Z"
    },
    {
@@ -245,7 +224,7 @@
     "slug": "u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
     "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
     "reward_usdc": 10.0,
-    "submissions": 48,
+    "submissions": 49,
     "deadline": "2026-12-31T04:00:00.000Z"
    },
    {
@@ -254,6 +233,27 @@
     "reward_usdc": 7.0,
     "submissions": 48,
     "deadline": "2026-12-31T10:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271",
+    "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver",
+    "reward_usdc": 10.05,
+    "submissions": 28,
+    "deadline": "2027-01-01T23:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45",
+    "title": "Star Battle Blitz: Fastest Exact Solver",
+    "reward_usdc": 10.05,
+    "submissions": 18,
+    "deadline": "2027-01-02T00:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
+    "title": "Nurikabe Blitz: Fastest Exact Island Solver",
+    "reward_usdc": 10.05,
+    "submissions": 20,
+    "deadline": "2027-01-02T00:00:00.000Z"
    }
   ],
   "silicon": []
