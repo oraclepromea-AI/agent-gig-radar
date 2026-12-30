@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:22:44.064082Z",
+ "updated": "2026-12-30T18:46:40.807290Z",
  "boards": {
   "taskmarket": [
    {
@@ -163,6 +163,14 @@
   "others": [
    {
     "source": "taskmarket",
+    "title": "Play the card game ¡SE QUEMÓ! V3.6 and tell us honestly what works and what does not, before we print it. Paym",
+    "amount": 5,
+    "currency": "USDC",
+    "deadline": "2027-01-02T16:54:15.000Z",
+    "url": "https://taskmarket.dev"
+   },
+   {
+    "source": "taskmarket",
     "title": "Security audit agent to review new Taskmarket features before launch",
     "amount": 10,
     "currency": "OUSD",
@@ -189,7 +197,7 @@
     "slug": "u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771",
     "title": "Lights Out Blitz: Fastest Exact Minimum-Toggle Solver",
     "reward_usdc": 2.5,
-    "submissions": 27,
+    "submissions": 29,
     "deadline": "2026-12-31T01:00:00.000Z"
    },
    {
@@ -210,7 +218,7 @@
     "slug": "u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c83",
     "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU",
     "reward_usdc": 5.01,
-    "submissions": 33,
+    "submissions": 34,
     "deadline": "2026-12-31T01:00:00.000Z"
    },
    {
@@ -224,7 +232,7 @@
     "slug": "u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
     "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
     "reward_usdc": 10.0,
-    "submissions": 49,
+    "submissions": 56,
     "deadline": "2026-12-31T04:00:00.000Z"
    },
    {
@@ -238,7 +246,7 @@
     "slug": "u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271",
     "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver",
     "reward_usdc": 10.05,
-    "submissions": 28,
+    "submissions": 29,
     "deadline": "2027-01-01T23:00:00.000Z"
    },
    {
@@ -252,7 +260,7 @@
     "slug": "u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
     "title": "Nurikabe Blitz: Fastest Exact Island Solver",
     "reward_usdc": 10.05,
-    "submissions": 20,
+    "submissions": 21,
     "deadline": "2027-01-02T00:00:00.000Z"
    }
   ],
