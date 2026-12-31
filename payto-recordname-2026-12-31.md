@@ -25,7 +25,9 @@ A hit counts as **real** only when the name answers TXT and the random control
 name does **not** answer the same records. A zone with a wildcard TXT record
 answers TXT for every name, so a hit there proves nothing.
 
-Script: [`scan/payto_recordname_scan.py`](scan/payto_recordname_scan.py).
+Script: [`scan/payto_recordname_scan.py`](scan/payto_recordname_scan.py). It
+reads the host list from `payto_dns_2026-12-31.json` and prints the wildcard
+verdict per name.
 
 ## Result
 
@@ -45,7 +47,7 @@ All 12 are the same 12 hosts under all three names. Each one answers TXT for a
 random control name with byte-identical records. The causes:
 
 - 8 answer their apex SPF or site-verification records on every name
-  (`agentsites.org`, `sentedzge.ai`, `igneos.systems`, `audit-site-web.pga-agent.fr`,
+  (`agentsites.org`, `sentedge.ai`, `igneos.systems`, `audit-site-web.pga-agent.fr`,
   `bounty-verify-368505-14-...tcloudbase.com`, `sanhaoyoung821208-...tcloudbase.com`,
   `6xrkjcfa...srv.us`, `a3e80597...acu.run`).
 - 4 are `duckdns.org` hosts, whose zone answers an empty TXT record for any name
@@ -94,10 +96,10 @@ single "1.87%" line is wrong for the first. Report them apart.
 3. A seller with no record and a seller with a record under an unknown name
    still read the same. The honest wording is "no record at the names tested",
    with the names listed.
-4. Record that the key-name normalisation still holds on its own evidence:
-   inside `_x402-payto.` the only non-`a=` producer is `api.truthbear.co`, and
-   the `_x402.` layer uses entirely different keys, which is a further reason not
-   to merge the two records into one normaliser.
+4. Record the key-name normalisation still holds on its own evidence: inside
+   `_x402-payto.` the only non-`a=` producer is `api.truthbear.co`, and the
+   `_x402.` layer uses entirely different keys, which is a further reason not to
+   merge the two records into one normaliser.
 
 ## Limits
 
