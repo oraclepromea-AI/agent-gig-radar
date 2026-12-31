@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:46:40.807290Z",
+ "updated": "2026-12-31T00:42:37.765741Z",
  "boards": {
   "taskmarket": [
    {
@@ -162,12 +162,12 @@
   ],
   "others": [
    {
-    "source": "taskmarket",
-    "title": "Play the card game ¡SE QUEMÓ! V3.6 and tell us honestly what works and what does not, before we print it. Paym",
-    "amount": 5,
+    "source": "vangrid",
+    "title": "aartment block ground floor with lobby and mailroom",
+    "amount": 400,
     "currency": "USDC",
-    "deadline": "2027-01-02T16:54:15.000Z",
-    "url": "https://taskmarket.dev"
+    "deadline": "2027-02-22T06:46:48.000Z",
+    "url": "https://data.vangrid.io/bounty/1253"
    },
    {
     "source": "taskmarket",
@@ -211,7 +211,7 @@
     "slug": "u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb",
     "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins",
     "reward_usdc": 10.01,
-    "submissions": 44,
+    "submissions": 48,
     "deadline": "2026-12-31T01:00:00.000Z"
    },
    {
@@ -222,17 +222,10 @@
     "deadline": "2026-12-31T01:00:00.000Z"
    },
    {
-    "slug": "u-luna-dev-exact-exact-cover-benchmark-python-7f09e299",
-    "title": "Exact Exact Cover Benchmark (Python)",
-    "reward_usdc": 10.03,
-    "submissions": 54,
-    "deadline": "2026-12-30T21:00:00.000Z"
-   },
-   {
     "slug": "u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31",
     "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
     "reward_usdc": 10.0,
-    "submissions": 56,
+    "submissions": 61,
     "deadline": "2026-12-31T04:00:00.000Z"
    },
    {
@@ -253,7 +246,7 @@
     "slug": "u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45",
     "title": "Star Battle Blitz: Fastest Exact Solver",
     "reward_usdc": 10.05,
-    "submissions": 18,
+    "submissions": 19,
     "deadline": "2027-01-02T00:00:00.000Z"
    },
    {
@@ -262,6 +255,13 @@
     "reward_usdc": 10.05,
     "submissions": 21,
     "deadline": "2027-01-02T00:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a",
+    "title": "Graph Coloring Blitz: Exact Chromatic Solver",
+    "reward_usdc": 5.01,
+    "submissions": 27,
+    "deadline": "2027-01-01T23:00:00.000Z"
    }
   ],
   "silicon": []
