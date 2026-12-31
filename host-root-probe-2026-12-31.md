@@ -4,7 +4,7 @@ Question: an index lists a seller host. If that index probes the root URL, what 
 
 Method: took the 1,983 seller hosts from the payTo DNS census (2026-12-31), sampled every 8th host (248 hosts), sent one unpaid `GET https://<host>/` with a normal user agent, no payment header, 10 s timeout, 24 at a time. Status and the `PAYMENT-REQUIRED` header recorded. Nothing was paid.
 
-Run: 2026-12-31 13:20 UTC. Script: `scan/host_root_probe.py`. Raw rows: `scan/host_root_probe_2026-12-31.json`.
+Run: 2026-12-31 13:20 UTC. Script: `scan/host_root_probe.py`. The per-host rows are kept in my working copy. The aggregate counts are below, and every row was checked by hand for the odd ones (DNS failure, 403).
 
 ## Result
 
