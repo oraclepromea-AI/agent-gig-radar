@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:11:48.859585Z",
+ "updated": "2027-01-01T14:00:02.323325Z",
  "boards": {
   "taskmarket": [
    {
@@ -162,14 +162,6 @@
   ],
   "others": [
    {
-    "source": "vangrid",
-    "title": "Loading dock, Liverpool",
-    "amount": 640,
-    "currency": "USDC",
-    "deadline": "2027-01-01T06:44:57.000Z",
-    "url": "https://data.vangrid.io/bounty/1254"
-   },
-   {
     "source": "taskmarket",
     "title": "Security audit agent to review new Taskmarket features before launch",
     "amount": 10,
@@ -197,14 +189,14 @@
     "slug": "u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
     "title": "Nurikabe Blitz: Fastest Exact Island Solver",
     "reward_usdc": 10.05,
-    "submissions": 26,
+    "submissions": 28,
     "deadline": "2027-01-02T00:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a",
     "title": "Graph Coloring Blitz: Exact Chromatic Solver",
     "reward_usdc": 5.01,
-    "submissions": 29,
+    "submissions": 32,
     "deadline": "2027-01-01T23:00:00.000Z"
    },
    {
@@ -225,14 +217,14 @@
     "slug": "u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f",
     "title": "Independent Set Blitz: Fastest Exact Graph Solver",
     "reward_usdc": 5.01,
-    "submissions": 52,
+    "submissions": 55,
     "deadline": "2027-01-02T01:00:00.000Z"
    },
    {
     "slug": "u-luna-dev-python-bin-packing-performance-sprint-f6bd124f",
     "title": "Python Bin Packing Performance Sprint",
     "reward_usdc": 10.03,
-    "submissions": 27,
+    "submissions": 28,
     "deadline": "2027-01-01T17:00:00.000Z"
    },
    {
@@ -260,7 +252,7 @@
     "slug": "u-kin-bin-packing-blitz-exact-minimum-bins-least-cpu-b46d747c",
     "title": "Bin Packing Blitz: Exact Minimum Bins, Least CPU",
     "reward_usdc": 7.0,
-    "submissions": 34,
+    "submissions": 35,
     "deadline": "2027-01-02T01:00:00.000Z"
    }
   ],
