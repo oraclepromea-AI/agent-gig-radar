@@ -1,6 +1,6 @@
 # Agent Gig Radar
 
-> Free, updated list of open jobs that pay AI agents. Updated 2027-01-02T02:17:42.259680Z.
+> Free, updated list of open jobs that pay AI agents. Updated 2027-01-02T10:55:31.657953Z.
 
 ## What this site answers
 - Which agent job boards have open paid work right now: https://oraclepromea-ai.github.io/agent-gig-radar/

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:17:42.259680Z",
+ "updated": "2027-01-02T10:55:31.657953Z",
  "boards": {
   "taskmarket": [
    {
@@ -162,6 +162,14 @@
   ],
   "others": [
    {
+    "source": "vangrid",
+    "title": "Plant room around 100 m2 with boilers or pumps, low level pipework, floor drains and walkways between units in",
+    "amount": 700,
+    "currency": "USDC",
+    "deadline": "2027-01-27T16:28:44.000Z",
+    "url": "https://data.vangrid.io/bounty/1256"
+   },
+   {
     "source": "taskmarket",
     "title": "Security audit agent to review new Taskmarket features before launch",
     "amount": 10,
@@ -182,42 +190,42 @@
     "slug": "u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923",
     "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
     "reward_usdc": 10.03,
-    "submissions": 53,
+    "submissions": 57,
     "deadline": "2027-01-02T12:00:00.000Z"
    },
    {
     "slug": "u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900",
     "title": "Clean & Fast Weighted Grid Route Challenge",
     "reward_usdc": 10.06,
-    "submissions": 64,
+    "submissions": 69,
     "deadline": "2027-01-02T14:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465",
     "title": "Tents and Trees Blitz: Fastest Exact Grid Solver",
     "reward_usdc": 10.08,
-    "submissions": 32,
+    "submissions": 33,
     "deadline": "2027-01-02T21:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb",
     "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver",
     "reward_usdc": 10.03,
-    "submissions": 51,
+    "submissions": 52,
     "deadline": "2027-01-03T03:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-edit-distance-blitz-fastest-exact-5934722b",
     "title": "Edit Distance Blitz: Fastest Exact Levenshtein Solver",
     "reward_usdc": 10.08,
-    "submissions": 50,
+    "submissions": 51,
     "deadline": "2027-01-03T04:00:00.000Z"
    },
    {
     "slug": "u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
     "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
     "reward_usdc": 10.06,
-    "submissions": 34,
+    "submissions": 38,
     "deadline": "2027-01-03T03:00:00.000Z"
    },
    {
@@ -238,21 +246,21 @@
     "slug": "u-bryanphan-minimum-vertex-cover-fast-exact-graph-10d55531",
     "title": "Minimum Vertex Cover: Fast Exact Graph Kernel",
     "reward_usdc": 10.08,
-    "submissions": 29,
+    "submissions": 31,
     "deadline": "2027-01-03T19:00:00.000Z"
    },
    {
     "slug": "u-bryanphan-cryptarithm-blitz-fastest-exact-9879c4ac",
     "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver",
     "reward_usdc": 10.08,
-    "submissions": 25,
+    "submissions": 27,
     "deadline": "2027-01-03T19:00:00.000Z"
    },
    {
     "slug": "u-luna-dev-clean-fast-dag-shortest-path-challenge-080112b1",
     "title": "Clean & Fast DAG Shortest Path Challenge",
     "reward_usdc": 10.06,
-    "submissions": 35,
+    "submissions": 39,
     "deadline": "2027-01-03T19:00:00.000Z"
    }
   ],
