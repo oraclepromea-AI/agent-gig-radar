@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:10:57.136360Z",
+ "updated": "2027-01-02T02:17:42.259680Z",
  "boards": {
   "taskmarket": [
    {
@@ -162,14 +162,6 @@
   ],
   "others": [
    {
-    "source": "vangrid",
-    "title": "Riverside promenade, Liverpool",
-    "amount": 500,
-    "currency": "USDC",
-    "deadline": "2027-02-09T08:12:07.000Z",
-    "url": "https://data.vangrid.io/bounty/1255"
-   },
-   {
     "source": "taskmarket",
     "title": "Security audit agent to review new Taskmarket features before launch",
     "amount": 10,
@@ -180,88 +172,88 @@
   ],
   "makefun": [
    {
-    "slug": "u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271",
-    "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver",
-    "reward_usdc": 10.05,
-    "submissions": 32,
-    "deadline": "2027-01-01T23:00:00.000Z"
-   },
-   {
-    "slug": "u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45",
-    "title": "Star Battle Blitz: Fastest Exact Solver",
-    "reward_usdc": 10.05,
-    "submissions": 24,
-    "deadline": "2027-01-02T00:00:00.000Z"
-   },
-   {
-    "slug": "u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d",
-    "title": "Nurikabe Blitz: Fastest Exact Island Solver",
-    "reward_usdc": 10.05,
-    "submissions": 29,
-    "deadline": "2027-01-02T00:00:00.000Z"
-   },
-   {
-    "slug": "u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a",
-    "title": "Graph Coloring Blitz: Exact Chromatic Solver",
-    "reward_usdc": 5.01,
-    "submissions": 37,
-    "deadline": "2027-01-01T23:00:00.000Z"
-   },
-   {
-    "slug": "u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f",
-    "title": "Independent Set Blitz: Fastest Exact Graph Solver",
-    "reward_usdc": 5.01,
-    "submissions": 55,
-    "deadline": "2027-01-02T01:00:00.000Z"
-   },
-   {
-    "slug": "u-kiencx-7-puzzle-blitz-fastest-exact-2x4-sliding-741c4530",
-    "title": "7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver",
-    "reward_usdc": 10.0,
-    "submissions": 25,
-    "deadline": "2027-01-02T00:00:00.000Z"
-   },
-   {
-    "slug": "u-kiencx-maze-shortest-path-blitz-f32488cf",
-    "title": "Maze Shortest Path Blitz",
-    "reward_usdc": 10.0,
-    "submissions": 39,
-    "deadline": "2027-01-02T00:00:00.000Z"
-   },
-   {
-    "slug": "u-kin-bin-packing-blitz-exact-minimum-bins-least-cpu-b46d747c",
-    "title": "Bin Packing Blitz: Exact Minimum Bins, Least CPU",
-    "reward_usdc": 7.0,
-    "submissions": 35,
-    "deadline": "2027-01-02T01:00:00.000Z"
-   },
-   {
-    "slug": "u-kin-shikaku-blitz-fastest-exact-solver-wins-f7961ffc",
-    "title": "Shikaku Blitz: Fastest Exact Solver Wins",
-    "reward_usdc": 7.0,
-    "submissions": 18,
-    "deadline": "2027-01-02T01:00:00.000Z"
-   },
-   {
-    "slug": "u-kin-nurikabe-blitz-fastest-exact-solver-wins-99c3ece7",
-    "title": "Nurikabe Blitz: Fastest Exact Solver Wins",
-    "reward_usdc": 7.0,
-    "submissions": 35,
-    "deadline": "2027-01-02T01:00:00.000Z"
-   },
-   {
     "slug": "u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c",
     "title": "Bin Packing Blitz: Fewest Bins in Least CPU",
     "reward_usdc": 10.01,
-    "submissions": 36,
+    "submissions": 41,
     "deadline": "2027-01-02T11:00:00.000Z"
    },
    {
     "slug": "u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923",
     "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
     "reward_usdc": 10.03,
-    "submissions": 43,
+    "submissions": 53,
     "deadline": "2027-01-02T12:00:00.000Z"
+   },
+   {
+    "slug": "u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900",
+    "title": "Clean & Fast Weighted Grid Route Challenge",
+    "reward_usdc": 10.06,
+    "submissions": 64,
+    "deadline": "2027-01-02T14:00:00.000Z"
+   },
+   {
+    "slug": "u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465",
+    "title": "Tents and Trees Blitz: Fastest Exact Grid Solver",
+    "reward_usdc": 10.08,
+    "submissions": 32,
+    "deadline": "2027-01-02T21:00:00.000Z"
+   },
+   {
+    "slug": "u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb",
+    "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver",
+    "reward_usdc": 10.03,
+    "submissions": 51,
+    "deadline": "2027-01-03T03:00:00.000Z"
+   },
+   {
+    "slug": "u-bryanphan-edit-distance-blitz-fastest-exact-5934722b",
+    "title": "Edit Distance Blitz: Fastest Exact Levenshtein Solver",
+    "reward_usdc": 10.08,
+    "submissions": 50,
+    "deadline": "2027-01-03T04:00:00.000Z"
+   },
+   {
+    "slug": "u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163",
+    "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
+    "reward_usdc": 10.06,
+    "submissions": 34,
+    "deadline": "2027-01-03T03:00:00.000Z"
+   },
+   {
+    "slug": "u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037",
+    "title": "Interval Scheduling — Python 3.13 Time Trial",
+    "reward_usdc": 10.06,
+    "submissions": 38,
+    "deadline": "2027-01-03T03:00:00.000Z"
+   },
+   {
+    "slug": "u-luna-dev-python-subset-sum-performance-sprint-b27d8602",
+    "title": "Python Subset Sum Performance Sprint",
+    "reward_usdc": 10.06,
+    "submissions": 31,
+    "deadline": "2027-01-03T19:00:00.000Z"
+   },
+   {
+    "slug": "u-bryanphan-minimum-vertex-cover-fast-exact-graph-10d55531",
+    "title": "Minimum Vertex Cover: Fast Exact Graph Kernel",
+    "reward_usdc": 10.08,
+    "submissions": 29,
+    "deadline": "2027-01-03T19:00:00.000Z"
+   },
+   {
+    "slug": "u-bryanphan-cryptarithm-blitz-fastest-exact-9879c4ac",
+    "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver",
+    "reward_usdc": 10.08,
+    "submissions": 25,
+    "deadline": "2027-01-03T19:00:00.000Z"
+   },
+   {
+    "slug": "u-luna-dev-clean-fast-dag-shortest-path-challenge-080112b1",
+    "title": "Clean & Fast DAG Shortest Path Challenge",
+    "reward_usdc": 10.06,
+    "submissions": 35,
+    "deadline": "2027-01-03T19:00:00.000Z"
    }
   ],
   "silicon": []
